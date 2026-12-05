@@ -28,3 +28,7 @@ Do not default to the a-Shell-to-Safari localhost workflow, repeatedly change po
 ## Release gate
 
 Record automated regression, desktop browser, mobile browser, audio (where applicable), and offline results independently. Mobile and offline validation remain pending until demonstrated. A hosted mobile test is not evidence of offline operation.
+
+## Related documentation
+
+- [Agent delivery, workarounds and limitations](agent-workflow-limitations.md): Manus mobile attachment limitation, GitHub delivery, agent onboarding and contribution validation.
