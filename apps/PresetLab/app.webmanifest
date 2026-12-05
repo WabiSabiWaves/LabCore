@@ -1,0 +1,9 @@
+{
+  "name": "Wabi Sabi Labs — PresetLab",
+  "short_name": "PresetLab",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ec",
+  "theme_color": "#f4f2ec"
+}

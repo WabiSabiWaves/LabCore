@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec">
+  <meta name="description" content="An offline, customizable generative preset naming engine from Wabi Sabi Labs.">
+  <title>Experiment 001 — Generative Preset Naming Engine</title>
+  <link rel="stylesheet" href="../../labcore/css/labcore.css">
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../../labcore/js/labcore.js" defer></script>
+  <script src="js/engine.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="shell lc-shell">
+    <header class="masthead lc-masthead">
+      <a class="brand" href="#top" aria-label="Wabi Sabi Labs home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">WABI SABI <span>LABS</span></span>
+      </a>
+      <span class="version">EXPERIMENT 001 <i></i> v0.1.0</span>
+    </header>
+
+    <section class="intro" id="top" aria-labelledby="page-title">
+      <p class="eyebrow">GENERATIVE PRESET NAMING ENGINE</p>
+      <h1 id="page-title">A name for<br><em>what comes next.</em></h1>
+      <p class="intro-copy">Pair a little chance with a little intention.<br class="desktop-break"> Shape the word banks. Find the combination.</p>
+    </section>
+
+    <section class="workspace lc-section" aria-label="Preset name generator">
+      <div class="section-heading">
+        <div>
+          <span class="step-label">01 / WORD BANKS</span>
+          <h2>Start with two lists</h2>
+        </div>
+        <button class="text-button" id="reset-vocabulary" type="button">Restore original words <span aria-hidden="true">↺</span></button>
+      </div>
+
+      <div class="banks">
+        <div class="bank">
+          <div class="bank-heading">
+            <label for="adjectives">Adjectives</label>
+            <span class="bank-count" id="adjective-count">—</span>
+          </div>
+          <textarea id="adjectives" name="adjectives" spellcheck="false" autocapitalize="off" aria-describedby="adjective-help"></textarea>
+          <p class="field-hint" id="adjective-help">One word or phrase per line.</p>
+        </div>
+        <div class="bank">
+          <div class="bank-heading">
+            <label for="nouns">Nouns</label>
+            <span class="bank-count" id="noun-count">—</span>
+          </div>
+          <textarea id="nouns" name="nouns" spellcheck="false" autocapitalize="off" aria-describedby="noun-help"></textarea>
+          <p class="field-hint" id="noun-help">One word or phrase per line.</p>
+        </div>
+      </div>
+
+      <div class="bank-footnote">
+        <span class="save-indicator" aria-hidden="true"></span>
+        <span id="save-status" role="status" aria-live="polite">Your word banks stay on this device.</span>
+        <span class="combination-count" id="combination-count">— unique combinations</span>
+      </div>
+
+      <div class="generator-bar">
+        <div class="quantity-control">
+          <label for="quantity">Make</label>
+          <input id="quantity" name="quantity" type="number" min="1" max="100" step="1" value="12" inputmode="numeric">
+          <span>names</span>
+        </div>
+        <button class="generate-button" id="generate" type="button">
+          <span>Generate names</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <p class="message" id="generation-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="results lc-section" aria-labelledby="results-title">
+      <div class="results-heading">
+        <div>
+          <span class="step-label">02 / THE RESULT</span>
+          <div class="results-title-line">
+            <h2 id="results-title">Your names</h2>
+            <span class="result-count" id="result-count" aria-live="polite">0</span>
+          </div>
+        </div>
+        <div class="result-actions">
+          <button class="utility-button lc-button" id="copy-all" type="button" disabled>Copy all</button>
+          <button class="utility-button lc-button" id="export-txt" type="button" disabled>TXT ↓</button>
+          <button class="utility-button lc-button" id="export-csv" type="button" disabled>CSV ↓</button>
+        </div>
+      </div>
+      <ol class="name-list" id="name-list" aria-label="Generated preset names">
+        <li class="empty-state" id="empty-state"><span class="empty-mark" aria-hidden="true">✳</span><span>Your next name is waiting here.</span></li>
+      </ol>
+      <p class="results-note" id="results-note">Each combination is unique within a generated list.</p>
+    </section>
+
+    <footer class="footer">
+      <span>MADE FOR THE UNNAMED THING.</span>
+      <span>NO SIGNAL REQUIRED <i></i> WS—001</span>
+    </footer>
+  </main>
+  <noscript><p class="noscript">This naming tool needs JavaScript enabled in your browser. It does not need an internet connection.</p></noscript>
+</body>
+</html>

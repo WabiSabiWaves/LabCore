@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec">
+  <meta name="description" content="Explore integer properties locally with NumberLab, a standalone LabCore application.">
+  <title>NumberLab — Integer Explorer</title>
+  <link rel="stylesheet" href="../../labcore/css/labcore.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../../labcore/js/labcore.js" defer></script>
+  <script src="app-config.js" defer></script>
+  <script src="js/engine.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="lc-shell number-shell">
+    <header class="lc-masthead">
+      <a class="lc-brand" href="#main" aria-label="Wabi Sabi Labs, NumberLab">WABI SABI <span>LABS</span></a>
+      <span class="number-version">LABCORE v0.1.0 <i></i> APP 004</span>
+    </header>
+
+    <section class="number-intro" id="main" aria-labelledby="app-title">
+      <p class="number-eyebrow">A STANDALONE LABCORE APPLICATION</p>
+      <h1 id="app-title">Number<span>Lab</span></h1>
+      <p id="app-description">Explore the quiet structure inside an integer.</p>
+    </section>
+
+    <section class="lc-section number-workspace" aria-labelledby="input-title">
+      <div class="section-topline"><span>01 / INPUT</span><span>LOCAL COMPUTATION · NO NETWORK</span></div>
+      <form id="analysis-form" novalidate>
+        <label for="integer-input" id="input-label">Integer to explore</label>
+        <div class="input-row">
+          <input id="integer-input" name="integer" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="input-hint" required>
+          <button class="number-primary" id="run" type="submit">Analyze integer</button>
+        </div>
+        <p id="input-hint" class="input-hint">Whole numbers from −1,000,000,000,000 to 1,000,000,000,000.</p>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="lc-section number-results" aria-labelledby="result-title">
+      <div class="results-heading">
+        <div><span class="section-label">02 / NUMBER PROFILE</span><h2 id="result-title">Your integer</h2></div>
+        <div class="actions" aria-label="Result actions">
+          <button class="lc-button" id="copy" type="button" disabled>Copy</button>
+          <button class="lc-button" id="download" type="button" disabled>Download TXT</button>
+        </div>
+      </div>
+      <p id="classification" class="classification" aria-live="polite">Enter an integer to begin.</p>
+      <dl id="metrics" class="metrics" aria-label="Integer properties">
+        <div><dt>Prime</dt><dd id="prime-value">—</dd></div>
+        <div><dt>Parity</dt><dd id="parity-value">—</dd></div>
+        <div><dt>Perfect square</dt><dd id="square-value">—</dd></div>
+        <div><dt>Positive divisors</dt><dd id="divisor-value">—</dd></div>
+        <div><dt>Digit sum / root</dt><dd id="digit-value">—</dd></div>
+        <div><dt>Binary</dt><dd id="binary-value">—</dd></div>
+      </dl>
+      <div class="factor-panel">
+        <h3>Prime factorization</h3>
+        <p id="factor-value" class="factor-value">—</p>
+      </div>
+      <pre id="report" class="report" tabindex="0" aria-label="Complete analysis report"></pre>
+    </section>
+
+    <footer class="number-footer"><span>FOURTH APPLICATION · NEW ENGINE</span><span>VANILLA JS · STATIC FILES</span></footer>
+  </main>
+  <noscript><p class="noscript">NumberLab needs JavaScript enabled. It runs locally and does not need an internet connection.</p></noscript>
+</body>
+</html>
