@@ -1,0 +1,2675 @@
+{
+  "schema_version": "0.1.0",
+  "updated_on": "2026-12-06",
+  "scope": "Initial LabCore discovery and prior catalog triage; not an installed dependency list. No candidate is enabled by this registry.",
+  "entries": [
+    {
+      "id": "agentgateway--agentgateway",
+      "name": "AgentGateway",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://github.com/agentgateway/agentgateway",
+        "kind": "github",
+        "discovery": "prior LabCore discovery",
+        "verification": "pending_repository_review"
+      },
+      "status": "draft_integration",
+      "license": {
+        "reported": "Apache-2.0",
+        "verified": false
+      },
+      "version": {
+        "candidate": "v1.8.1",
+        "commit": null
+      },
+      "capabilities": [
+        "MCP security gateway"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "No real backend; authenticate callers before production"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "labcore_draft_commit",
+        "links": [
+          "https://github.com/WabiSabiWaves/LabCore/pull/1"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Identity, authorization and routing",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Validate draft PR in isolated environment",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--admiral-mcp",
+      "name": "Admiral",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://github.com/sandraschi/admiral-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Human approval notifications"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Independent verified approver; bind approval to exact action"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Identity, authorization and routing",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--mcp-studio",
+      "name": "MCP Studio",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://github.com/sandraschi/mcp-studio",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "MCP inspection and testing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only discovery; no arbitrary execution"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Identity, authorization and routing",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--mcp-federation-hub",
+      "name": "MCP Federation Hub",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://github.com/sandraschi/mcp-federation-hub",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Server orchestration"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Compare with gateway; no duplicate routing plane"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Identity, authorization and routing",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--observability-mcp",
+      "name": "Observability MCP",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://github.com/sandraschi/observability-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Telemetry"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Redact credentials and private payloads"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Identity, authorization and routing",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--giskard-mcp",
+      "name": "Giskard MCP",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://github.com/sandraschi/giskard-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "AI security testing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Synthetic inputs and isolated targets"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Identity, authorization and routing",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "open-policy-agent--opa",
+      "name": "Open Policy Agent",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://github.com/open-policy-agent/opa",
+        "kind": "github",
+        "discovery": "prior LabCore discovery",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Policy evaluation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Compare with native gateway policy; default deny"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/open-policy-agent/opa"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Identity, authorization and routing",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--monitoring-mcp",
+      "name": "Monitoring MCP",
+      "module": "LabCore",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/monitoring-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Monitoring"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only health checks"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Shared infrastructure interface",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--depot-mcp",
+      "name": "Depot MCP",
+      "module": "LabCore",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/depot-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Artifact management"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Restrict artifact paths and writes"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Shared infrastructure interface",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--osc-mcp",
+      "name": "OSC MCP",
+      "module": "Control",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/osc-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "OSC routing and control"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "Loopback read-only first; allowlist destinations and messages"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "OSC/MIDI control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "celian-mrc--serum-mcp",
+      "name": "Serum MCP",
+      "module": "PresetBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/Celian-mrc/serum-mcp",
+        "kind": "github",
+        "discovery": "prior LabCore discovery",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Serum 2 preset inspection and editing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Copied presets only; no original bank writes"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/Celian-mrc/serum-mcp"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Preset/patch adapter; preserve source format",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--vcv-rack-mcp",
+      "name": "VCV Rack MCP",
+      "module": "PresetBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/vcv-rack-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Modular patch inspection and editing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Copied patches only; separate live control and process launch permissions"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Preset/patch adapter; preserve source format",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--reaper-mcp",
+      "name": "REAPER MCP",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/reaper-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "DAW automation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Disposable projects; no scripts or arbitrary file access initially"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio engine/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--stems-mcp",
+      "name": "Stems MCP",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/stems-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Stem separation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Local test audio; restrict output paths"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio engine/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "mikemorenodsp--awesome-puredata",
+      "name": "Awesome Pure Data",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/MikeMorenoDSP/awesome-puredata",
+        "kind": "github",
+        "discovery": "prior LabCore discovery",
+        "verification": "pending_repository_review"
+      },
+      "status": "reference_only",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Pure Data ecosystem discovery"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Catalog only; assess individual dependencies"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/MikeMorenoDSP/awesome-puredata"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio engine/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "danikoenig--driftstation",
+      "name": "DriftStation",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/danikoenig/DriftStation",
+        "kind": "github",
+        "discovery": "prior LabCore discovery",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Audio project discovery"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Inspect source and establish adapter fit before any execution"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/danikoenig/DriftStation"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio engine/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--sfx-mcp",
+      "name": "SFX MCP",
+      "module": "AudioBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/sfx-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Sound effects library"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only asset discovery; review asset rights"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio processing/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--audiotool-nexus-mcp",
+      "name": "Audiotool Nexus MCP",
+      "module": "AudioBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/audiotool-nexus-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Browser DAW bridge"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "No external credentials until reviewed"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio processing/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--mixx-dj-mcp",
+      "name": "Mixxx DJ MCP",
+      "module": "AudioBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/mixx-dj-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "DJ workflow"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Simulated control; no live performance"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio processing/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--butterchurn-mcp",
+      "name": "Butterchurn MCP",
+      "module": "AudioBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/butterchurn-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Audio visualization"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Synthetic audio input"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio processing/control adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--grandorgue-mcp",
+      "name": "GrandOrgue MCP",
+      "module": "AudioBridge",
+      "priority": "P3",
+      "source": {
+        "url": "https://github.com/sandraschi/grandorgue-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Virtual organ control"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Offline fixture only"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio engine adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--magentart-mcp",
+      "name": "Magentart MCP",
+      "module": "AudioBridge",
+      "priority": "P3",
+      "source": {
+        "url": "https://github.com/sandraschi/magentart-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Generative music"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "audio-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Offline fixture and license review"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio engine adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--reversing-mcp",
+      "name": "Reversing MCP",
+      "module": "HardwareBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/reversing-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Binary analysis"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Owned or authorized samples; isolate untrusted binaries"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--logic-analyzer-mcp",
+      "name": "Logic Analyzer MCP",
+      "module": "HardwareBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/logic-analyzer-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Digital signal inspection"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Simulation before hardware"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--oscilloscope-mcp",
+      "name": "Oscilloscope MCP",
+      "module": "HardwareBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/oscilloscope-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Analog signal inspection"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Simulation or read-only captures"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--bus-pirate-mcp",
+      "name": "Bus Pirate MCP",
+      "module": "HardwareBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/bus-pirate-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Serial bus communication"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "No live bus writes before device review"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--test-fixture-mcp",
+      "name": "Test Fixture MCP",
+      "module": "HardwareBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/test-fixture-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Repeatable hardware testing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Simulated fixture first"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--jtag-swd-mcp",
+      "name": "JTAG SWD MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/jtag-swd-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Hardware debugging"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "No flash writes, resets or protection changes"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--multimeter-mcp",
+      "name": "Multimeter MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/multimeter-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Electrical measurement"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only measurements"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--function-generator-mcp",
+      "name": "Function Generator MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/function-generator-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Signal generation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "No real outputs until limits verified"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--power-supply-mcp",
+      "name": "Power Supply MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/power-supply-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Bench power control"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "No energized outputs; independent electrical limits"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--bench-orchestrator-mcp",
+      "name": "Bench Orchestrator MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/bench-orchestrator-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Coordinated bench tests"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Simulated devices; no automatic physical actions"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--spectrum-analyzer-mcp",
+      "name": "Spectrum Analyzer MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/spectrum-analyzer-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Frequency analysis"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only captured data"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--bench-camera-mcp",
+      "name": "Bench Camera MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/bench-camera-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Visual documentation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Explicit capture consent; local storage"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--openbci-mcp",
+      "name": "OpenBCI MCP",
+      "module": "HardwareBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/openbci-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Sensor interoperability"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Synthetic data; no sensitive physiological capture"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Hardware adapter with independent device safeguards",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--freecad-mcp",
+      "name": "FreeCAD MCP",
+      "module": "MakerBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/freecad-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Parametric mechanical design"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Disposable models; no machine control"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "CAD/fabrication adapter; portable exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--codecad-mcp",
+      "name": "CodeCAD MCP",
+      "module": "MakerBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/codecad-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Code-driven models"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "No arbitrary scripts without isolation"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "CAD/fabrication adapter; portable exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--blender-mcp",
+      "name": "Blender MCP",
+      "module": "MakerBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/blender-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "3D modeling"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Sandboxed scenes; restrict script execution"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "CAD/fabrication adapter; portable exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--kicad-mcp",
+      "name": "KiCad MCP",
+      "module": "MakerBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/kicad-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "PCB design"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Copied designs; no fabrication orders"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "CAD/fabrication adapter; portable exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--qcad-mcp",
+      "name": "QCAD MCP",
+      "module": "MakerBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/qcad-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Technical drawings"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Copied drawings"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "CAD/fabrication adapter; portable exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--godot-mcp",
+      "name": "Godot MCP",
+      "module": "MakerBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/godot-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Interactive environments"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Disposable project; no arbitrary execution"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "CAD/fabrication adapter; portable exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--inkscape-mcp",
+      "name": "Inkscape MCP",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/inkscape-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Vector design"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Copied assets"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Media adapter; portable asset exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--gimp-mcp",
+      "name": "GIMP MCP",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/gimp-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Image processing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Copied assets"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Media adapter; portable asset exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--davinci-resolve-mcp",
+      "name": "DaVinci Resolve MCP",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/davinci-resolve-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Video production"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Disposable project; no publishing"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Media adapter; portable asset exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--obs-mcp",
+      "name": "OBS MCP",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/obs-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Recording and streaming"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "No live stream or capture without consent"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Media adapter; portable asset exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--vfx-mcp",
+      "name": "VFX MCP",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/vfx-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Media processing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Restrict FFmpeg inputs and outputs"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Media adapter; portable asset exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--immich-mcp",
+      "name": "Immich MCP",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/immich-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Media archives"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only test collection; no deletes"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Media adapter; portable asset exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--demo-vid-mcp",
+      "name": "Demo Video MCP",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/demo-vid-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Product demonstrations"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Local exports only"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Media adapter; portable asset exports",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--obsidian-mcp",
+      "name": "Obsidian MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/obsidian-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Markdown knowledge base"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Copied vault; no bulk writes"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--advanced-memory-mcp",
+      "name": "Advanced Memory MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/advanced-memory-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Knowledge retrieval"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Synthetic corpus; no private data initially"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--calibremcp",
+      "name": "Calibre MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/calibremcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Reference library"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only test library"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--arxiv-mcp",
+      "name": "arXiv MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/arxiv-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Research discovery"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Public sources only"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--pdf-mcp",
+      "name": "PDF MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/pdf-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Document analysis"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Sandbox untrusted documents"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--rss-mcp",
+      "name": "RSS MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/rss-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "News monitoring"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Allowlist feeds; treat content as untrusted"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--documentation-mcp",
+      "name": "Documentation MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/documentation-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Project documentation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Read-only first; review writes"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--multi-backup-mcp",
+      "name": "Multi Backup MCP",
+      "module": "KnowledgeBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/sandraschi/multi-backup-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Redundant backups"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "file-sandbox",
+        "initial_access": "none",
+        "restrictions": [
+          "Dry run; no deletion or credential exposure"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable documents and metadata adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sandraschi--local-llm-mcp",
+      "name": "Local LLM MCP",
+      "module": "LocalAI",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sandraschi/local-llm-mcp",
+        "kind": "github",
+        "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Local inference"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "local-service",
+        "initial_access": "none",
+        "restrictions": [
+          "No private data until storage and network behavior reviewed"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Provider-independent inference adapter",
+        "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
+      },
+      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "formal-ai",
+      "name": "Formal AI",
+      "module": "LabCore",
+      "priority": "P0",
+      "source": {
+        "url": "https://www.formal.ai/",
+        "kind": "website",
+        "discovery": "prior LabCore discovery",
+        "verification": "pending_repository_review"
+      },
+      "status": "reference_only",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Agent security architecture reference"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "reference",
+        "initial_access": "none",
+        "restrictions": [
+          "No deployment or vendor dependency"
+        ],
+        "approval": "not_applicable"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://www.formal.ai/"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Vendor-independent security interface",
+        "strategy": "Use architectural ideas rather than requiring the service"
+      },
+      "next_action": "Compare policy and approval concepts with open-source alternatives",
+      "reviewed_on": "2026-12-06"
+    }
+  ]
+}
