@@ -2777,6 +2777,64 @@
       },
       "next_action": "Track public host source and release, license and boot recovery; inspect ARM64 CLAP and controller interfaces; cross-reference FM-1 portability; Decent Sampler 1.46.1 release notes dated 2026-12-06 mention sndstation launcher 0.20, not proof of public OS release. Website index blob 1df6d4b99b4efd560e364771fd8fd4e0905bd911.",
       "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "forever-machines",
+      "name": "Forever Machines",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://forevermachines.net/",
+        "kind": "website",
+        "discovery": "Direct project discovery; cross-reference FM-1 Research Library, MotionCore, PresetBridge and interface research",
+        "verification": "pending_repository_review"
+      },
+      "status": "reference_only",
+      "license": {
+        "reported": "Custom Forever Machines SDK License v1.0 (2026-11-15); personal/noncommercial research with attribution, written commercial license required; restrictions on redistribution, competing libraries, standalone sample packs and ML datasets. Separate MCP and Fune plugin licenses not verified.",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "JavaScript Web Audio machine and effect hosting",
+        "Local stdio MCP development workbench with test bench",
+        "Cross-platform distribution including AUv3, Max for Live, Steam Deck and Raspberry Pi",
+        "Eight experimental Fune FM-1 plugins (six synths and two effects); upstream emulator testing only",
+        "Shared tempo/key and scenes via Conductor"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "reference",
+        "initial_access": "none",
+        "restrictions": [
+          "Architectural research only; no copying or redistribution of SDK or Materials into LabCore, commercial deployment or standalone audio packs without applicable authorization",
+          "Do not scrape collection or use Materials for ML training or evaluation",
+          "Review downloaded MCP script and its separate license before running; restrict local bridge, files, network, microphone, motion and location permissions; no publishing without explicit approval",
+          "No physical FM-1 deployment before firmware compatibility and recovery verification"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://forevermachines.net/workbench.html",
+          "https://forevermachines.net/manual/",
+          "https://forevermachines.net/sdk/LICENSE.txt",
+          "https://www.npmjs.com/package/@forevermachines/sdk",
+          "https://forevermachines.net/fm1/",
+          "https://forevermachines.net/platform-notes/"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Independent Web Audio instrument/effect interface, portable state and separate MCP development adapter",
+        "strategy": "Study documented architectural concepts; implement independently using appropriately licensed components; consider written vendor partnership if needed. Preserve device-specific Fune adapter boundaries."
+      },
+      "next_action": "Inspect documented Machine/Effect APIs and MCP script licensing; separately record eight Fune plugins and emulator-only evidence in Research Library; seek clarification of commercial and standalone audio rights before any reuse.",
+      "reviewed_on": "2026-12-06"
     }
   ]
 }
