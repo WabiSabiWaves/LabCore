@@ -2670,6 +2670,61 @@
       },
       "next_action": "Compare policy and approval concepts with open-source alternatives",
       "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "charlesvestal--schwung",
+      "name": "Schwung (formerly Move Everything)",
+      "module": "HardwareBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/charlesvestal/schwung",
+        "kind": "github",
+        "discovery": "Direct repository discovery; Research Library / AudioBridge cross-reference",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "MIT core; mixed third-party licenses including GPL-3.0-or-later screen-reader-linked binary",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Parallel UI and custom instrument/effects hosting for Ableton Move",
+        "Community module catalog and manager",
+        "Boot target selection and documented recovery",
+        "MIDI routing and audio integration"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Documentation and offline source analysis only until owned hardware, firmware compatibility and recovery procedure are verified",
+          "No SSH, launcher modifications, module installation or physical device access initially",
+          "Keep real-time DSP outside network gateway; require independent device safeguards"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/charlesvestal/schwung",
+          "https://github.com/charlesvestal/schwung/blob/main/docs/ARCHITECTURE.md",
+          "https://github.com/charlesvestal/schwung/blob/main/THIRD_PARTY_LICENSES.md",
+          "https://schwung.dev/manual.html",
+          "https://schwung.dev/catalog.html"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Device-specific HardwareBridge adapter plus AudioBridge module-host interface",
+        "strategy": "Use documented module APIs where possible; keep stock recovery independent, preserve portable presets and fixtures, do not require Schwung for other devices."
+      },
+      "next_action": "Pin revision, inspect module manifest and API, map firmware compatibility and recovery, review mixed licensing, inventory modules separately; test offline before device access",
+      "reviewed_on": "2026-12-06"
     }
   ]
 }
