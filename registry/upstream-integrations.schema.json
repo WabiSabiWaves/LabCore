@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LabCore Upstream Integration Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "updated_on",
+    "scope",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "updated_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "module",
+          "priority",
+          "source",
+          "status",
+          "license",
+          "version",
+          "capabilities",
+          "dependencies",
+          "security",
+          "evidence",
+          "replacement",
+          "next_action",
+          "reviewed_on"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "module": {
+            "enum": [
+              "LabCore",
+              "Control",
+              "PresetBridge",
+              "AudioBridge",
+              "HardwareBridge",
+              "MakerBridge",
+              "MediaBridge",
+              "KnowledgeBridge",
+              "LocalAI"
+            ]
+          },
+          "priority": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "url",
+              "kind",
+              "discovery",
+              "verification"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "kind": {
+                "enum": [
+                  "github",
+                  "website"
+                ]
+              },
+              "discovery": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verification": {
+                "enum": [
+                  "pending_repository_review",
+                  "reviewed"
+                ]
+              }
+            }
+          },
+          "status": {
+            "enum": [
+              "candidate",
+              "reference_only",
+              "draft_integration",
+              "sandbox_validated",
+              "approved",
+              "retired",
+              "rejected"
+            ]
+          },
+          "license": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "reported",
+              "verified"
+            ],
+            "properties": {
+              "reported": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "verified": {
+                "type": "boolean"
+              }
+            }
+          },
+          "version": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "candidate",
+              "commit"
+            ],
+            "properties": {
+              "candidate": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "commit": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "capabilities": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "dependencies": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "security": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "environment",
+              "initial_access",
+              "restrictions",
+              "approval"
+            ],
+            "properties": {
+              "environment": {
+                "type": "string",
+                "minLength": 1
+              },
+              "initial_access": {
+                "const": "none"
+              },
+              "restrictions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "approval": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "level",
+              "links",
+              "runtime"
+            ],
+            "properties": {
+              "level": {
+                "enum": [
+                  "discovery_lead",
+                  "labcore_draft_commit",
+                  "source_review",
+                  "runtime_test",
+                  "deployment_review"
+                ]
+              },
+              "links": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "runtime": {
+                "enum": [
+                  "not_validated",
+                  "passed",
+                  "failed"
+                ]
+              }
+            }
+          },
+          "replacement": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "contract",
+              "strategy"
+            ],
+            "properties": {
+              "contract": {
+                "type": "string",
+                "minLength": 1
+              },
+              "strategy": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed_on": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}
