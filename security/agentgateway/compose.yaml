@@ -1,0 +1,25 @@
+services:
+  gateway:
+    image: cr.agentgateway.dev/agentgateway:v1.8.1
+    command: ["-f", "/config/config.yaml"]
+    ports:
+      - "127.0.0.1:3300:3300"
+    volumes:
+      - ./config.yaml:/config/config.yaml:ro
+    networks: [sandbox]
+    depends_on: [fixture]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  fixture:
+    image: python:3.12-slim
+    command: ["python", "-B", "/app/fixture.py"]
+    volumes:
+      - ./fixture.py:/app/fixture.py:ro
+    user: "65534:65534"
+    read_only: true
+    networks: [sandbox]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+networks:
+  sandbox:
+    internal: true
