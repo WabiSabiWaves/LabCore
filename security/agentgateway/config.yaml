@@ -1,0 +1,14 @@
+# Local simulation only. No production identities or hardware are connected.
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+mcp:
+  port: 3300
+  statefulMode: stateless
+  dnsRebindingProtection: true
+  policies:
+    mcpAuthorization:
+      rules:
+      - 'mcp.tool.name == "labcore_status"'
+  targets:
+  - name: labcore-simulator
+    mcp:
+      host: http://fixture:8000/mcp
