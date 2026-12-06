@@ -426,11 +426,11 @@
         "url": "https://github.com/sandraschi/osc-mcp",
         "kind": "github",
         "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
-        "verification": "pending_repository_review"
+        "verification": "reviewed"
       },
       "status": "candidate",
       "license": {
-        "reported": null,
+        "reported": "MIT root LICENSE inspected; transitive/asset rights pending",
         "verified": false
       },
       "version": {
@@ -438,21 +438,28 @@
         "commit": null
       },
       "capabilities": [
-        "OSC routing and control"
+        "OSC send/receive",
+        "MIDI-to-OSC mapping",
+        "OSCQuery discovery"
       ],
-      "dependencies": null,
+      "dependencies": [
+        "FastMCP",
+        "Python 3.12+",
+        "python-osc (verify exact lock)"
+      ],
       "security": {
         "environment": "local-service",
         "initial_access": "none",
         "restrictions": [
-          "Loopback read-only first; allowlist destinations and messages"
+          "Loopback disposable OSC receiver only; prohibit subnet scan, triggers, arbitrary targets and workflow execution; keep real-time DSP outside MCP."
         ],
         "approval": "required for mutating or sensitive actions"
       },
       "evidence": {
-        "level": "discovery_lead",
+        "level": "source_review",
         "links": [
-          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+          "https://github.com/sandraschi/osc-mcp/blob/master/README.md",
+          "https://github.com/sandraschi/osc-mcp/blob/master/LICENSE"
         ],
         "runtime": "not_validated"
       },
@@ -460,7 +467,7 @@
         "contract": "OSC/MIDI control adapter",
         "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
       },
-      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "next_action": "Compare existing HardwareBridge/Pure Data OSC loopback adapter; inspect send-path destination validation and pin source; test allowlisted address/value bounds.",
       "reviewed_on": "2026-12-06"
     },
     {
@@ -472,11 +479,11 @@
         "url": "https://github.com/Celian-mrc/serum-mcp",
         "kind": "github",
         "discovery": "prior LabCore discovery",
-        "verification": "pending_repository_review"
+        "verification": "reviewed"
       },
       "status": "candidate",
       "license": {
-        "reported": null,
+        "reported": "MIT root LICENSE inspected; transitive/asset rights pending",
         "verified": false
       },
       "version": {
@@ -484,21 +491,32 @@
         "commit": null
       },
       "capabilities": [
-        "Serum 2 preset inspection and editing"
+        "Serum 2 file generation and edit",
+        "Parameter schema and preset description"
       ],
-      "dependencies": null,
+      "dependencies": [
+        "Python >=3.11",
+        "cbor2",
+        "mcp",
+        "numpy",
+        "pydantic",
+        "zstandard"
+      ],
       "security": {
         "environment": "file-sandbox",
         "initial_access": "none",
         "restrictions": [
-          "Copied presets only; no original bank writes"
+          "Use disposable preset folder, no live bank writes or DAW access; inspect sample and wavetable path handling, rights and overwrite controls."
         ],
         "approval": "required for mutating or sensitive actions"
       },
       "evidence": {
-        "level": "discovery_lead",
+        "level": "source_review",
         "links": [
-          "https://github.com/Celian-mrc/serum-mcp"
+          "https://github.com/Celian-mrc/serum-mcp/blob/main/README.md",
+          "https://github.com/Celian-mrc/serum-mcp/blob/main/LICENSE",
+          "https://github.com/Celian-mrc/serum-mcp/blob/main/pyproject.toml",
+          "https://github.com/Celian-mrc/serum-mcp/blob/main/src/serum_mcp/server.py"
         ],
         "runtime": "not_validated"
       },
@@ -506,7 +524,7 @@
         "contract": "Preset/patch adapter; preserve source format",
         "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
       },
-      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "next_action": "Inspect parser and file write paths, test round-trip on synthetic fixtures; verify in licensed Serum 2 with human listening.",
       "reviewed_on": "2026-12-06"
     },
     {
@@ -518,11 +536,11 @@
         "url": "https://github.com/sandraschi/vcv-rack-mcp",
         "kind": "github",
         "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
-        "verification": "pending_repository_review"
+        "verification": "reviewed"
       },
       "status": "candidate",
       "license": {
-        "reported": null,
+        "reported": "MIT root LICENSE inspected; transitive/asset rights pending",
         "verified": false
       },
       "version": {
@@ -530,21 +548,29 @@
         "commit": null
       },
       "capabilities": [
-        "Modular patch inspection and editing"
+        "VCV JSON patch generation and validation",
+        "Module catalog",
+        "OSC address maps"
       ],
-      "dependencies": null,
+      "dependencies": [
+        "VCV Rack 2 (manual validation)",
+        "FastMCP",
+        "Starlette",
+        "optional osc-mcp"
+      ],
       "security": {
         "environment": "file-sandbox",
         "initial_access": "none",
         "restrictions": [
-          "Copied patches only; separate live control and process launch permissions"
+          "File-only fixture first; deny plugin sideload, process lifecycle, OSC writes and agentic execution; verify plugin-specific licenses."
         ],
         "approval": "required for mutating or sensitive actions"
       },
       "evidence": {
-        "level": "discovery_lead",
+        "level": "source_review",
         "links": [
-          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+          "https://github.com/sandraschi/vcv-rack-mcp/blob/main/README.md",
+          "https://github.com/sandraschi/vcv-rack-mcp/blob/main/LICENSE"
         ],
         "runtime": "not_validated"
       },
@@ -552,23 +578,23 @@
         "contract": "Preset/patch adapter; preserve source format",
         "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
       },
-      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "next_action": "Pin version; validate JSON fixtures and module IDs; native Rack round-trip and OSC end-to-end remain upstream manual gates.",
       "reviewed_on": "2026-12-06"
     },
     {
       "id": "sandraschi--reaper-mcp",
       "name": "REAPER MCP",
       "module": "AudioBridge",
-      "priority": "P1",
+      "priority": "P2",
       "source": {
         "url": "https://github.com/sandraschi/reaper-mcp",
         "kind": "github",
         "discovery": "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md",
-        "verification": "pending_repository_review"
+        "verification": "reviewed"
       },
       "status": "candidate",
       "license": {
-        "reported": null,
+        "reported": "MIT root LICENSE inspected; transitive/asset rights pending",
         "verified": false
       },
       "version": {
@@ -576,21 +602,28 @@
         "commit": null
       },
       "capabilities": [
-        "DAW automation"
+        "REAPER OSC control",
+        "Project and track queries",
+        "ReaScript execution"
       ],
-      "dependencies": null,
+      "dependencies": [
+        "REAPER",
+        "Python (verify manifest)",
+        "python-osc"
+      ],
       "security": {
         "environment": "audio-sandbox",
         "initial_access": "none",
         "restrictions": [
-          "Disposable projects; no scripts or arbitrary file access initially"
+          "Read-only project fixture first; deny recording, script execution, transport writes, project save and render until independently approved."
         ],
         "approval": "required for mutating or sensitive actions"
       },
       "evidence": {
-        "level": "discovery_lead",
+        "level": "source_review",
         "links": [
-          "https://github.com/sandraschi/sandraschi/blob/main/MCP_CATALOG.md"
+          "https://github.com/sandraschi/reaper-mcp/blob/master/README.md",
+          "https://github.com/sandraschi/reaper-mcp/blob/master/LICENSE"
         ],
         "runtime": "not_validated"
       },
@@ -598,7 +631,7 @@
         "contract": "Audio engine/control adapter",
         "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
       },
-      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "next_action": "Inspect ReaScript and OSC boundaries and exact dependency versions; evaluate only after disposable project safeguards.",
       "reviewed_on": "2026-12-06"
     },
     {
@@ -702,9 +735,9 @@
         "url": "https://github.com/danikoenig/DriftStation",
         "kind": "github",
         "discovery": "prior LabCore discovery",
-        "verification": "pending_repository_review"
+        "verification": "reviewed"
       },
-      "status": "candidate",
+      "status": "reference_only",
       "license": {
         "reported": null,
         "verified": false
@@ -714,21 +747,28 @@
         "commit": null
       },
       "capabilities": [
-        "Audio project discovery"
+        "Drifting memory DSP",
+        "Standalone engine tests (upstream documented)"
       ],
-      "dependencies": null,
+      "dependencies": [
+        "C++17",
+        "CMake",
+        "JUCE 8.0.4",
+        "clap-juce-extensions moving main branch"
+      ],
       "security": {
         "environment": "audio-sandbox",
         "initial_access": "none",
         "restrictions": [
-          "Inspect source and establish adapter fit before any execution"
+          "Research only; no copying, redistribution or embedding pending explicit source license and dependency rights."
         ],
         "approval": "required for mutating or sensitive actions"
       },
       "evidence": {
-        "level": "discovery_lead",
+        "level": "source_review",
         "links": [
-          "https://github.com/danikoenig/DriftStation"
+          "https://github.com/danikoenig/DriftStation/blob/main/README.md",
+          "https://github.com/danikoenig/DriftStation/blob/main/CMakeLists.txt"
         ],
         "runtime": "not_validated"
       },
@@ -736,7 +776,7 @@
         "contract": "Audio engine/control adapter",
         "strategy": "Keep upstream behind a LabCore interface; retain portable fixtures and export paths; assess alternatives before enabling."
       },
-      "next_action": "Verify repository, license, revision, tool schemas, dependencies and threat model; test offline fixture",
+      "next_action": "Locate applicable license or obtain permission; review immutable dependency revisions and standalone engine tests.",
       "reviewed_on": "2026-12-06"
     },
     {
@@ -2834,6 +2874,397 @@
         "strategy": "Study documented architectural concepts; implement independently using appropriately licensed components; consider written vendor partnership if needed. Preserve device-specific Fune adapter boundaries."
       },
       "next_action": "Inspect documented Machine/Effect APIs and MCP script licensing; separately record eight Fune plugins and emulator-only evidence in Research Library; seek clarification of commercial and standalone audio rights before any reuse.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "adamjmurray--producer-pal",
+      "name": "Producer Pal",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/adamjmurray/producer-pal",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "reviewed"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "MIT root LICENSE inspected; trademark separate; host and bundled dependency rights pending",
+        "verified": false
+      },
+      "version": {
+        "candidate": "2.6.1 (package.json observed, not a pinned release)",
+        "commit": null
+      },
+      "capabilities": [
+        "Ableton Live Set inspection and editing via REST and MCP",
+        "Track, clip, scene and device workflows",
+        "Optional AI-independent HTTP interface"
+      ],
+      "dependencies": [
+        "Ableton Live 12.3+ with Max for Live; 12.4+ recommended",
+        "Node >=24 for source development"
+      ],
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Unauthenticated local endpoint: keep remote control and tunnels off; loopback alone is not authentication",
+          "No experimental code execution builds; inspect release flags and pin artifact",
+          "Read-only tool allowlist with disposable Live Set; deny writes, remote access and provider egress by default",
+          "Treat tool output as untrusted; reject unknown arguments and check warnings/partial success; no blind write retry"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "source_review",
+        "links": [
+          "https://github.com/adamjmurray/producer-pal/blob/main/LICENSE",
+          "https://github.com/adamjmurray/producer-pal/blob/main/package.json",
+          "https://github.com/adamjmurray/producer-pal/blob/main/SECURITY.md",
+          "https://producer-pal.org/guide/rest-api"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "DAW session inspection and explicitly approved mutations",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Build mock REST contract tests for list tools and ppal-read-live-set; inspect pinned release and dependency provenance; verify native Max for Live in disposable set before live use.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "pure-data--pure-data",
+      "name": "Pure Data",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/pure-data/pure-data",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "reviewed"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "BSD-3-Clause-style root LICENSE.txt inspected; separately licensed components pending",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Native visual DSP and patch execution",
+        "OSC-capable synthesis target"
+      ],
+      "dependencies": [
+        "Native Pd runtime; platform build dependencies"
+      ],
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Disposable vanilla patch only; no arbitrary third-party patches or externals",
+          "Bound audio level and test watchdog/note-off; loopback only"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "source_review",
+        "links": [
+          "https://github.com/pure-data/pure-data/blob/master/README.txt",
+          "https://github.com/pure-data/pure-data/blob/master/LICENSE.txt"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Audio engine lifecycle and normalized parameter mapping",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Run prepared Motion-to-Sound patch in real Pd; pin release and record audible latency, disconnection and watchdog tests.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "libpd--libpd",
+      "name": "libpd",
+      "module": "AudioBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/libpd/libpd",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "reviewed"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "BSD-3-Clause-style root LICENSE.txt inspected; submodule and extras pending",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Embeddable Pure Data engine",
+        "Native host bindings"
+      ],
+      "dependencies": [
+        "C compiler",
+        "Make",
+        "Pinned Pure Data git submodule"
+      ],
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Pin parent and submodule commits; no auto-download build",
+          "Keep DSP audio callback separate from MCP and agent routing"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "source_review",
+        "links": [
+          "https://github.com/libpd/libpd/blob/master/README.md",
+          "https://github.com/libpd/libpd/blob/master/LICENSE.txt"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Embeddable audio engine adapter",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Evaluate headless C build and deterministic audio fixtures after native Pd baseline; inspect submodule and external licenses.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "toyxyz--toyxyz-rgbmocap",
+      "name": "RGB MoCap",
+      "module": "MediaBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/toyxyz/toyxyz_RGBMocap",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "MIT app reported in prior audit; model rights mixed",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "RGB skeletal motion reconstruction"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Prior audit lead only; no installation or deployment; verify license, model rights and immutable revision"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/toyxyz/toyxyz_RGBMocap"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "MotionCore skeletal data contract",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Review model rights and pinned source; test portable skeleton fixture.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "manuelgscom--inside-llm",
+      "name": "inside-llm",
+      "module": "LocalAI",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/manuelgscom/inside-llm",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "MIT reported in prior audit",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "GGUF model trace and evaluation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Prior audit lead only; no installation or deployment; verify license, model rights and immutable revision"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/manuelgscom/inside-llm"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Model Observatory trace format",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Verify source/license and trace schema; benchmark local-only replay.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "ainvfx--ainvfx-paintaplate",
+      "name": "PaintAPlate",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/AInVFX/ainvfx-paintaplate",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "Apache-2.0 app reported in prior audit; model rights mixed",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "ComfyUI video compositing"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Prior audit lead only; no installation or deployment; verify license, model rights and immutable revision"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/AInVFX/ainvfx-paintaplate"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Shared ComfyBridge job and asset contract",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Verify source and model manifests; prototype synthetic layer provenance.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "mickmumpitz--comfyui-splatkit-world",
+      "name": "SplatKit World",
+      "module": "MediaBridge",
+      "priority": "P2",
+      "source": {
+        "url": "https://github.com/mickmumpitz/ComfyUI-SplatKit-World",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": "MIT app reported in prior audit; dependency/model rights mixed",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Spatial scene generation and Gaussian splats"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Prior audit lead only; no installation or deployment; verify license, model rights and immutable revision"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/mickmumpitz/ComfyUI-SplatKit-World"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Shared ComfyBridge asset and job contract",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Verify source and model licenses; viewer-first portable assets.",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "minimax-ai--minimax-h3-image",
+      "name": "MiniMax H3 Image",
+      "module": "MediaBridge",
+      "priority": "P3",
+      "source": {
+        "url": "https://github.com/MiniMax-AI/MiniMax-H3-Image",
+        "kind": "github",
+        "discovery": "LabCore discovery and reconciliation, 2026-12-06",
+        "verification": "pending_repository_review"
+      },
+      "status": "reference_only",
+      "license": {
+        "reported": "Restricted community license reported in prior audit; US deployment excluded pending recheck",
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Image model research reference"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "isolated local evaluation only",
+        "initial_access": "none",
+        "restrictions": [
+          "Prior audit lead only; no installation or deployment; verify license, model rights and immutable revision"
+        ],
+        "approval": "Independent human review before enabling any mutating operation or deployment"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/MiniMax-AI/MiniMax-H3-Image"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Image model evaluation reference",
+        "strategy": "Keep upstream replaceable behind a LabCore adapter; preserve portable fixtures and exports."
+      },
+      "next_action": "Reverify current license; do not deploy or download model in restricted jurisdiction.",
       "reviewed_on": "2026-12-06"
     }
   ]
