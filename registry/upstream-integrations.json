@@ -2725,6 +2725,58 @@
       },
       "next_action": "Pin revision, inspect module manifest and API, map firmware compatibility and recovery, review mixed licensing, inventory modules separately; test offline before device access",
       "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "sndstation--sndstation-github-io",
+      "name": "SndStation",
+      "module": "HardwareBridge",
+      "priority": "P1",
+      "source": {
+        "url": "https://github.com/sndstation/sndstation.github.io",
+        "kind": "github",
+        "discovery": "Direct project website repository; cross-reference AudioBridge, FM-1 Research Library and interface research",
+        "verification": "pending_repository_review"
+      },
+      "status": "candidate",
+      "license": {
+        "reported": null,
+        "verified": false
+      },
+      "version": {
+        "candidate": null,
+        "commit": null
+      },
+      "capabilities": [
+        "Reported Debian-based handheld musical instrument platform with realtime kernel and CLAP hosting",
+        "Reported hardware abstraction and MIDI 2.0 over USB",
+        "Potential FM-1 firmware portability; developer reports prototypes, not a public implementation"
+      ],
+      "dependencies": null,
+      "security": {
+        "environment": "hardware-simulator",
+        "initial_access": "none",
+        "restrictions": [
+          "Website repository is a coming-soon landing page, not the OS source; main sndstation/sndstation repository returned 404",
+          "No install, boot image, physical device or network control until source, supported hardware, license and recovery are independently verified",
+          "Keep plugin DSP outside agent gateway; verify individual plugin and asset licenses"
+        ],
+        "approval": "required for mutating or sensitive actions"
+      },
+      "evidence": {
+        "level": "discovery_lead",
+        "links": [
+          "https://github.com/sndstation/sndstation.github.io/blob/main/index.html",
+          "https://cdm.link/sndstation-linux-distro-for-game-handhelds/",
+          "https://store.decentsamples.com/downloads/decent-sampler/versions"
+        ],
+        "runtime": "not_validated"
+      },
+      "replacement": {
+        "contract": "Portable CLAP host and device-control interfaces; separate Linux hardware adapter",
+        "strategy": "Prefer standard CLAP and MIDI contracts, portable presets and device-independent test fixtures; do not require SndStation for other devices."
+      },
+      "next_action": "Track public host source and release, license and boot recovery; inspect ARM64 CLAP and controller interfaces; cross-reference FM-1 portability; Decent Sampler 1.46.1 release notes dated 2026-12-06 mention sndstation launcher 0.20, not proof of public OS release. Website index blob 1df6d4b99b4efd560e364771fd8fd4e0905bd911.",
+      "reviewed_on": "2026-12-06"
     }
   ]
 }
